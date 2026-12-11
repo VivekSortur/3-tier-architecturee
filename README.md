@@ -3,7 +3,7 @@
 Flask App deployed on AWS using 3-Tier Architecture.
 
 
-![Architecture Diagram](architecture.jpg)
+![Architecture Diagram](architecture3.png)
 
 # Architecture Flow
 User -> ALB -> EC2 (Flask App) -> RDS (MySQL)
