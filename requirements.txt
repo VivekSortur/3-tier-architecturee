@@ -1,0 +1,5 @@
+# Flask - For creating web app
+Flask==3.0.0
+
+# PyMySQL - For connecting Flask to RDS MySQL
+PyMySQL==1.1.0
